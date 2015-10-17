@@ -1,4 +1,5 @@
-`social-contacts: {
+This is the data structure provide by the firebase database:
+ social-contacts: {
    users: {
      $uid: {
        email: String,
@@ -94,4 +95,4 @@
        
      }
    }
-}`
+ }
